@@ -1,4 +1,4 @@
-Task 1: Running a C++ Program
+/*Task 1: Running a C++ Program
 in Visual Studio
 1. Source Code (task1.cpp)
 #include <iostream>
@@ -25,3 +25,13 @@ Type: task1.exe OR .\task1.exe
 Example Output
 Enter an integer: 7
 You entered: 7
+*/
+#include <iostream>
+using namespace std;
+int main() {
+    int number;
+    cout << "Enter an integer: ";
+    cin >> number;
+    cout << "You entered: " << number << endl;
+    return 0;
+}
